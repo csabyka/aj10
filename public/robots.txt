@@ -1,5 +1,5 @@
 User-agent: *
 Disallow: /api/
-Crawl-delay: 5
+Crawl-delay: 2
 
 Sitemap: https://aj10.hu/sitemap.xml

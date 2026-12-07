@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
   <url>
-       <loc>https://aj10.hu/</loc>
-       <lastmod>2026-12-05T17:26:28+00:00</lastmod>
-       <priority>1.0000</priority>
+    <loc>https://aj10.hu/hu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://aj10.hu/hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aj10.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aj10.hu/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aj10.hu/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://aj10.hu/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://aj10.hu/hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aj10.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aj10.hu/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aj10.hu/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aj10.hu/de/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://aj10.hu/hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aj10.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aj10.hu/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aj10.hu/"/>
+    <priority>0.8</priority>
   </url>
 </urlset>

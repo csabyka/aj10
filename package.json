@@ -2,6 +2,7 @@
   "name": "lime-orange",
   "private": true,
   "scripts": {
+    "build": "node scripts/build.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },

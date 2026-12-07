@@ -1,5 +1,19 @@
-// Cloudflare Worker: /api/availability = Booking iCal -> JSON (15 perc cache). Minden más a statikus fájlokból jön.
+// Cloudflare Worker: /api/availability = Booking iCal -> JSON (15 perc cache); / = átirányítás a nyelvi oldalra (/hu/, /en/, /de/).
+// Minden más a statikus fájlokból jön.
 const FEEDS = { lime: 'ICAL_LIME', orange: 'ICAL_ORANGE' };
+
+const LANGS = ['hu', 'en', 'de'];
+function pickLang(req) {
+  const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)lang=(hu|en|de)\b/);
+  if (c) return c[1];
+  const al = req.headers.get('accept-language');
+  if (!al) return 'hu'; // keresőrobotok (nincs Accept-Language) a magyar oldalt kapják
+  for (const part of al.split(',')) {
+    const t = part.trim().slice(0, 2).toLowerCase();
+    if (LANGS.includes(t)) return t;
+  }
+  return 'en';
+}
 
 function parse(text) {
   const out = [];
@@ -14,6 +28,9 @@ function parse(text) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    if (url.pathname === '/') {
+      return new Response(null, { status: 302, headers: { location: `/${pickLang(req)}/${url.search}`, vary: 'Accept-Language, Cookie', 'cache-control': 'private, no-store' } });
+    }
     if (url.pathname !== '/api/availability') return env.ASSETS.fetch(req);
 
     const cache = caches.default;

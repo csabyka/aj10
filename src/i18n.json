@@ -1,0 +1,203 @@
+{
+ "hu": {
+  "nHouses": "Házak",
+  "nLoc": "Elhelyezkedés",
+  "nCal": "Foglaltság",
+  "nTips": "Ajánlott helyek",
+  "hero": "Mobilház 6 főre, privát terasszal.",
+  "introT": "Két mobilház, egy nyugodt nyaralás.",
+  "introP": "Lime és Orange: egyforma, teljesen felszerelt házak, a Balaton közelében. Foglalj az Airbnb-n vagy a Booking.com-on.",
+  "bike": "kerékpárral a Balatonig",
+  "car": "autóval a Balatonig",
+  "walk": "sétával a Balatonig",
+  "legend": "Sötét napok foglaltak. Az érkezés napja számít első foglalt napnak.",
+  "err": "A foglaltság most nem érhető el ehhez a házhoz. Kérjük, nézd meg az Airbnb vagy Booking.com oldalon.",
+  "cat": {
+   "egesz": "Külső",
+   "terasz": "Terasz",
+   "nappali": "Nappali",
+   "konyha": "Konyha",
+   "nagyhalo": "Háló",
+   "kisszoba": "Szoba",
+   "furdo": "Fürdő"
+  },
+  "feat": [
+   "6 személy, 3 hálószoba",
+   "1 szoba duplaággyal, 2 szoba 2-2 szimpla ággyal",
+   "Teljesen felszerelt konyha: hűtő, mikró, kávéfőző",
+   "Zuhanyzós fürdő, külön wc",
+   "Privát terasz"
+  ],
+  "title": "Lime & Orange – mobilházak a Balatonnál, Balatonfőkajár",
+  "desc": "Két 35 m²-es, 6 fős mobilház Balatonfőkajáron: saját terasz, kert, kültéri konyha, ingyenes parkoló és EV-töltő. Kutyabarát, 5 perc autóval a Balatontól.",
+  "og": "hu_HU",
+  "nFaq": "Gyakori kérdések",
+  "faq": [
+   [
+    "Milyen messze van a Balaton az AJ10 mobilházaktól?",
+    "A Balaton partja és a balatonakarattyai strandok autóval mindössze 5 perc, kerékpárral 10 perc, gyalogosan pedig 30 perc alatt elérhetők. Vendégeinknek ingyenes kerékpárhasználatot biztosítunk."
+   ],
+   [
+    "Van elektromos autó töltési lehetőség a szálláson?",
+    "Igen, a szálláshely telkén belül ingyenes magánparkoló és elektromos autó töltőállomás (EV charger) is rendelkezésre áll."
+   ],
+   [
+    "Hozható kutya vagy kisállat a mobilházakba?",
+    "Igen, mind a Lime, mind az Orange mobilház kisállatbarát, a házi kedvenceket térítés ellenében fogadjuk."
+   ],
+   [
+    "Milyen közel van a Balaton Park Circuit versenypálya?",
+    "A balatonfőkajári Balaton Park Circuit versenypálya mindössze néhány perc autóútra található a szállástól."
+   ]
+  ],
+  "rating": "★★★★★ 5.0 / 5 (Airbnb) · 10 / 10 (Booking.com) – 9 vendégértékelés alapján",
+  "addr": "Arany János utca 10., 8164 Balatonfőkajár, Magyarország",
+  "ntak": "NTAK regisztrációs szám:",
+  "ld": {
+   "name": "Lime & Orange – mobilházak a Balatonnál",
+   "desc": "Két különálló, 35 m²-es, 6 fős, 3 hálószobás mobilház (Lime és Orange) saját terasszal, kerttel, kültéri konyhával, tűzrakóhellyel és elektromos autó töltővel Balatonfőkajáron, 5 perc autóútra a Balatontól.",
+   "guest": "Vendég (Booking.com / Airbnb)",
+   "review": "Kiváló felszereltségű, tiszta mobilház saját terasszal és kerttel, segítőkész házigazdákkal, közel a Balatonhoz.",
+   "place": "3 hálószobás mobilház (Lime és Orange)",
+   "placeDesc": "35 m²-es, 6 fős, 3 hálószobás mobilház 1 franciaággyal és 4 egyszemélyes ággyal, felszerelt konyhával, zuhanyzós fürdőszobával, saját terasszal és kerttel.",
+   "offers": "Kiadó mobilházak",
+   "limeHouse": "Lime mobilház",
+   "orangeHouse": "Orange mobilház",
+   "houseDesc": "35 m²-es, 6 fős, 3 hálószobás mobilház saját terasszal és kerttel."
+  }
+ },
+ "en": {
+  "nHouses": "Houses",
+  "nLoc": "Location",
+  "nCal": "Availability",
+  "nTips": "Recommended places",
+  "hero": "Mobile home for 6 with a private terrace.",
+  "introT": "Two mobile homes, one relaxed holiday.",
+  "introP": "Lime and Orange: identical, fully equipped homes near Lake Balaton. Book on Airbnb or Booking.com.",
+  "bike": "by bike to the lake",
+  "car": "by car to the lake",
+  "walk": "on foot to the lake",
+  "legend": "Dark days are booked. The arrival day counts as the first booked day.",
+  "err": "Availability is currently unavailable for this house. Please check Airbnb or Booking.com.",
+  "cat": {
+   "egesz": "Exterior",
+   "terasz": "Terrace",
+   "nappali": "Living room",
+   "konyha": "Kitchen",
+   "nagyhalo": "Bedroom",
+   "kisszoba": "Bedroom",
+   "furdo": "Bathroom"
+  },
+  "feat": [
+   "6 guests, 3 bedrooms",
+   "1 room with a double bed, 2 rooms with 2 single beds each",
+   "Fully equipped kitchen: fridge, microwave, coffee maker",
+   "Bathroom with shower, separate toilet",
+   "Private terrace"
+  ],
+  "title": "Lime & Orange – Mobile Homes near Lake Balaton, Balatonfőkajár",
+  "desc": "Two 35 m² mobile homes for 6 guests in Balatonfőkajár: private terrace, garden, outdoor kitchen, free parking, EV charger. Pet-friendly, 5 min to Lake Balaton.",
+  "og": "en_US",
+  "nFaq": "FAQ",
+  "faq": [
+   [
+    "How far is Lake Balaton from the AJ10 mobile homes?",
+    "The shore of Lake Balaton and the beaches of Balatonakarattya are just a 5-minute drive, a 10-minute bike ride or a 30-minute walk away. We provide free bicycles for our guests."
+   ],
+   [
+    "Is there an electric car charging option at the property?",
+    "Yes, free private parking and an electric vehicle charging station (EV charger) are available on the property."
+   ],
+   [
+    "Can I bring a dog or other pet to the mobile homes?",
+    "Yes, both the Lime and the Orange mobile home are pet-friendly, and pets are welcome for an additional fee."
+   ],
+   [
+    "How close is the Balaton Park Circuit race track?",
+    "The Balaton Park Circuit race track in Balatonfőkajár is only a few minutes' drive from the accommodation."
+   ]
+  ],
+  "rating": "★★★★★ 5.0 / 5 (Airbnb) · 10 / 10 (Booking.com) – based on 9 guest reviews",
+  "addr": "Arany János utca 10, 8164 Balatonfőkajár, Hungary",
+  "ntak": "NTAK registration number:",
+  "ld": {
+   "name": "Lime & Orange – Mobile Homes near Lake Balaton",
+   "desc": "Two separate 35 m² mobile homes for 6 guests with 3 bedrooms (Lime and Orange), each with a private terrace, garden, outdoor kitchen, fire pit and EV charger in Balatonfőkajár, a 5-minute drive from Lake Balaton.",
+   "guest": "Guest (Booking.com / Airbnb)",
+   "review": "Excellently equipped, clean mobile home with its own terrace and garden, helpful hosts, close to Lake Balaton.",
+   "place": "3-bedroom mobile home (Lime and Orange)",
+   "placeDesc": "35 m² mobile home for 6 guests with 3 bedrooms, 1 double bed and 4 single beds, a fully equipped kitchen, a bathroom with shower, a private terrace and a garden.",
+   "offers": "Mobile homes for rent",
+   "limeHouse": "Lime mobile home",
+   "orangeHouse": "Orange mobile home",
+   "houseDesc": "35 m² mobile home for 6 guests with 3 bedrooms, a private terrace and a garden."
+  }
+ },
+ "de": {
+  "nHouses": "Häuser",
+  "nLoc": "Lage",
+  "nCal": "Belegung",
+  "nTips": "Empfehlungen",
+  "hero": "Mobilheim für 6 Personen mit privater Terrasse.",
+  "introT": "Zwei Mobilheime, ein entspannter Urlaub.",
+  "introP": "Lime und Orange: identische, voll ausgestattete Häuser in der Nähe des Balatons. Buchen Sie über Airbnb oder Booking.com.",
+  "bike": "mit dem Rad zum See",
+  "car": "mit dem Auto zum See",
+  "walk": "zu Fuß zum See",
+  "legend": "Dunkle Tage sind belegt. Der Anreisetag zählt als erster belegter Tag.",
+  "err": "Die Belegung ist für dieses Haus derzeit nicht verfügbar. Bitte auf Airbnb oder Booking.com nachsehen.",
+  "cat": {
+   "egesz": "Außenansicht",
+   "terasz": "Terrasse",
+   "nappali": "Wohnzimmer",
+   "konyha": "Küche",
+   "nagyhalo": "Schlafzimmer",
+   "kisszoba": "Schlafzimmer",
+   "furdo": "Bad"
+  },
+  "feat": [
+   "6 Personen, 3 Schlafzimmer",
+   "1 Zimmer mit Doppelbett, 2 Zimmer mit je 2 Einzelbetten",
+   "Voll ausgestattete Küche: Kühlschrank, Mikrowelle, Kaffeemaschine",
+   "Dusche, separates WC",
+   "Private Terrasse"
+  ],
+  "title": "Lime & Orange – Mobilheime am Balaton, Balatonfőkajár",
+  "desc": "Zwei 35-m²-Mobilheime für je 6 Gäste in Balatonfőkajár: Terrasse, Garten, Außenküche, Gratis-Parkplatz, E-Ladestation. Haustierfreundlich, 5 Min. zum Balaton.",
+  "og": "de_DE",
+  "nFaq": "Häufige Fragen",
+  "faq": [
+   [
+    "Wie weit ist der Balaton von den AJ10-Mobilheimen entfernt?",
+    "Das Ufer des Balatons und die Strände von Balatonakarattya sind mit dem Auto nur 5 Minuten, mit dem Fahrrad 10 Minuten und zu Fuß 30 Minuten entfernt. Unsere Gäste können kostenlos Fahrräder nutzen."
+   ],
+   [
+    "Gibt es eine Lademöglichkeit für Elektroautos?",
+    "Ja, auf dem Grundstück stehen ein kostenloser privater Parkplatz und eine Ladestation für Elektroautos (EV-Charger) zur Verfügung."
+   ],
+   [
+    "Darf ich einen Hund oder ein anderes Haustier mitbringen?",
+    "Ja, sowohl das Lime- als auch das Orange-Mobilheim sind haustierfreundlich, Haustiere sind gegen Gebühr willkommen."
+   ],
+   [
+    "Wie nah ist die Rennstrecke Balaton Park Circuit?",
+    "Die Rennstrecke Balaton Park Circuit in Balatonfőkajár ist nur wenige Autominuten von der Unterkunft entfernt."
+   ]
+  ],
+  "rating": "★★★★★ 5.0 / 5 (Airbnb) · 10 / 10 (Booking.com) – basierend auf 9 Gästebewertungen",
+  "addr": "Arany János utca 10, 8164 Balatonfőkajár, Ungarn",
+  "ntak": "NTAK-Registrierungsnummer:",
+  "ld": {
+   "name": "Lime & Orange – Mobilheime am Balaton",
+   "desc": "Zwei separate, 35 m² große Mobilheime für je 6 Personen mit 3 Schlafzimmern (Lime und Orange), jeweils mit eigener Terrasse, Garten, Außenküche, Feuerstelle und E-Auto-Ladestation in Balatonfőkajár, 5 Autominuten vom Balaton entfernt.",
+   "guest": "Gast (Booking.com / Airbnb)",
+   "review": "Hervorragend ausgestattetes, sauberes Mobilheim mit eigener Terrasse und Garten, hilfsbereite Gastgeber, nah am Balaton.",
+   "place": "Mobilheim mit 3 Schlafzimmern (Lime und Orange)",
+   "placeDesc": "35 m² großes Mobilheim für 6 Personen mit 3 Schlafzimmern, 1 Doppelbett und 4 Einzelbetten, voll ausgestatteter Küche, Bad mit Dusche, eigener Terrasse und Garten.",
+   "offers": "Mobilheime zu vermieten",
+   "limeHouse": "Lime Mobilheim",
+   "orangeHouse": "Orange Mobilheim",
+   "houseDesc": "35 m² großes Mobilheim für 6 Personen mit 3 Schlafzimmern, eigener Terrasse und Garten."
+  }
+ }
+}

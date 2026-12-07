@@ -75,15 +75,17 @@ footer{padding:32px 20px;text-align:center;color:var(--mut);font-size:14px}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "VacationRental",
-  "@id": "https://aj10.hu",
-  "priceRange": "35 000 - 65 000 HUF",
-  "name": "Lime & Orange – mobilházak a Balatonnál",
-  "description": "Két különálló, 35 m²-es, 6 fős, 3 hálószobás mobilház (Lime és Orange) saját terasszal, kerttel, kültéri konyhával, tűzrakóhellyel és elektromos autó töltővel Balatonfőkajáron, 5 perc autóútra a Balatontól.",
-  "url": "https://aj10.hu",
-  "identifier": "MA26126525",
-  "additionalType": "https://schema.org/House",
-  "image": [
+  "@graph": [
+    {
+      "@type": "VacationRental",
+      "additionalType": "House",
+      "@id": "https://aj10.hu",
+      "priceRange": "35 000 - 65 000 HUF",
+      "name": "Lime & Orange – mobilházak a Balatonnál",
+      "description": "Két különálló, 35 m²-es, 6 fős, 3 hálószobás mobilház (Lime és Orange) saját terasszal, kerttel, kültéri konyhával, tűzrakóhellyel és elektromos autó töltővel Balatonfőkajáron, 5 perc autóútra a Balatontól.",
+      "url": "https://aj10.hu",
+      "identifier": "MA26126525",
+      "image": [
         "https://aj10.hu/img/lime_egesz.webp",
         "https://aj10.hu/img/lime_terasz3.webp",
         "https://cf.bstatic.com/xdata/images/hotel/max1024x768/908603750.jpg?k=2bc2778e79693ec71d0efc65d0b782ff994f6d68f5d110bf6f738c62c6c4d32e&o=",
@@ -92,130 +94,168 @@ footer{padding:32px 20px;text-align:center;color:var(--mut);font-size:14px}
         "https://a0.muscache.com/im/pictures/hosting/Hosting-1719563075730676330/original/b6b50764-272d-4810-81ba-c8a0abe374fb.jpeg?im_w=2560",
         "https://a0.muscache.com/im/pictures/hosting/Hosting-1719563075730676330/original/8b060b03-b471-48b2-9d4d-0eb06c10378a.jpeg?im_w=2560",
         "https://a0.muscache.com/im/pictures/hosting/Hosting-1719563075730676330/original/2e9ce87b-fc4c-4929-8b00-ef8453fc2483.jpeg?im_w=2560"
-  ],
-  "inLanguage": ["hu", "en", "de"],
-  "telephone": "+36305509862",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Arany János utca 10.",
-    "addressLocality": "Balatonfőkajár",
-    "postalCode": "8164",
-    "addressRegion": "VE",
-    "addressCountry": "HU"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 47.015036621853774,
-    "longitude": 18.20546848170482
-  },
-  "checkinTime": "15:00",
-  "checkoutTime": "10:00",
-  "petsAllowed": true,
-  "smokingAllowed": false,
-  "knowsLanguage": ["hu", "en", "de"],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "9"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "author": {
-        "@type": "Person",
-        "name": "Vendég (Booking.com / Airbnb)"
+      ],
+      "inLanguage": ["hu", "en", "de"],
+      "telephone": "+36305509862",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Arany János utca 10.",
+        "addressLocality": "Balatonfőkajár",
+        "postalCode": "8164",
+        "addressRegion": "VE",
+        "addressCountry": "HU"
       },
-      "datePublished": "2026-08-15",
-      "reviewBody": "Kiváló felszereltségű, tiszta mobilház saját terasszal és kerttel, segítőkész házigazdákkal, közel a Balatonhoz.",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 47.015036621853774,
+        "longitude": 18.20546848170482
+      },
+      "checkinTime": "15:00",
+      "checkoutTime": "10:00",
+      "petsAllowed": true,
+      "smokingAllowed": false,
+      "knowsLanguage": ["hu", "en", "de"],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
         "bestRating": "5",
-        "worstRating": "1"
-      }
-    }
-  ],
-  "sameAs": [
-        "https://www.booking.com/hotel/hu/aj10-lime.hu.html",
-        "https://www.airbnb.com/rooms/1719563075730676330"
-  ],
-  "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Ingyenes Wi-Fi", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Légkondicionálás", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Ingyenes magánparkoló a telken", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Elektromos autó töltőállomás (EV charger)", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Kisállat térítés ellenében bevihető", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Saját kert és terasz", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Kültéri grillező", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Tűzrakóhely és függőágy", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Ingyenes kerékpárhasználat", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Elektromos kerékpár bérlés", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Síkképernyős TV", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Nemdohányzó szobák", "value": true }
-  ],
-  "containsPlace": {
-    "@type": "Accommodation",
-    "name": "3 hálószobás mobilház (Lime és Orange)",
-    "description": "35 m²-es, 6 fős, 3 hálószobás mobilház 1 franciaággyal és 4 egyszemélyes ággyal, felszerelt konyhával, zuhanyzós fürdőszobával, saját terasszal és kerttel.",
-    "floorSize": {
-      "@type": "QuantitativeValue",
-      "value": 35,
-      "unitCode": "MTK"
-    },
-    "occupancy": {
-      "@type": "QuantitativeValue",
-      "value": 6,
-      "maxValue": 6,
-      "unitCode": "C62"
-    },
-    "numberOfBedrooms": 3,
-    "numberOfBathroomsTotal": 1,
-    "petsAllowed": true,
-    "bed": [
-      { "@type": "BedDetails", "typeOfBed": "Double", "numberOfBeds": 1 },
-      { "@type": "BedDetails", "typeOfBed": "Single", "numberOfBeds": 4 }
-    ]
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Kiadó mobilházak",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Lime mobilház",
-        "url": "https://www.booking.com/hotel/hu/aj10-lime.hu.html",
-        "itemOffered": {
-          "@type": "Accommodation",
-          "name": "Lime mobilház",
-          "description": "35 m²-es, 6 fős, 3 hálószobás mobilház saját terasszal és kerttel.",
-          "occupancy": {
-            "@type": "QuantitativeValue",
-            "value": 6,
-            "unitCode": "C62"
-          }
-        }
+        "worstRating": "1",
+        "ratingCount": "9"
       },
-      {
-        "@type": "Offer",
-        "name": "Orange mobilház",
-        "url": "https://www.airbnb.com/rooms/1719563075730676330",
-        "itemOffered": {
-          "@type": "Accommodation",
-          "name": "Orange mobilház",
-          "description": "35 m²-es, 6 fős, 3 hálószobás mobilház saját terasszal és kerttel.",
-          "occupancy": {
-            "@type": "QuantitativeValue",
-            "value": 6,
-            "unitCode": "C62"
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Vendég (Booking.com / Airbnb)"
+          },
+          "datePublished": "2026-08-15",
+          "reviewBody": "Kiváló felszereltségű, tiszta mobilház saját terasszal és kerttel, segítőkész házigazdákkal, közel a Balatonhoz.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
           }
         }
+      ],
+      "sameAs": [
+        "https://www.booking.com/hotel/hu/aj10-lime.hu.html",
+	"https://www.airbnb.com/rooms/1719563075730676330"
+      ],
+      "containsPlace": {
+        "@type": "Accommodation",
+        "additionalType": "EntirePlace",
+        "name": "3 hálószobás mobilház (Lime és Orange)",
+        "description": "35 m²-es, 6 fős, 3 hálószobás mobilház 1 franciaággyal és 4 egyszemélyes ággyal, felszerelt konyhával, zuhanyzós fürdőszobával, saját terasszal és kerttel.",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 35,
+          "unitCode": "MTK"
+        },
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "value": 6,
+          "maxValue": 6,
+          "unitCode": "C62"
+        },
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 1,
+        "petsAllowed": true,
+        "bed": [
+          { "@type": "BedDetails", "typeOfBed": "Double", "numberOfBeds": 1 },
+          { "@type": "BedDetails", "typeOfBed": "Single", "numberOfBeds": 4 }
+        ],
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "wifi", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "airConditioning", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "freeParking", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "evCharger", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "petsAllowed", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "kitchen", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "patio", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "tv", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "noSmoking", "value": true }
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Kiadó mobilházak",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Lime mobilház",
+            "url": "https://www.booking.com/hotel/hu/aj10-lime.hu.html",
+            "itemOffered": {
+              "@type": "Accommodation",
+              "name": "Lime mobilház",
+              "description": "35 m²-es, 6 fős, 3 hálószobás mobilház saját terasszal és kerttel.",
+              "occupancy": {
+                "@type": "QuantitativeValue",
+                "value": 6,
+                "unitCode": "C62"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Orange mobilház",
+            "url": "https://www.airbnb.com/rooms/1719563075730676330",
+            "itemOffered": {
+              "@type": "Accommodation",
+              "name": "Orange mobilház",
+              "description": "35 m²-es, 6 fős, 3 hálószobás mobilház saját terasszal és kerttel.",
+              "occupancy": {
+                "@type": "QuantitativeValue",
+                "value": 6,
+                "unitCode": "C62"
+              }
+            }
+          }
+        ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Milyen messze van a Balaton az AJ10 mobilházaktól?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Balaton partja és a balatonakarattyai strandok autóval mindössze 5 perc, kerékpárral 10 perc, gyalogosan pedig 30 perc alatt elérhetők. Vendégeinknek ingyenes kerékpárhasználatot biztosítunk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Van elektromos autó töltési lehetőség a szálláson?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, a szálláshely telkén belül ingyenes magánparkoló és elektromos autó töltőállomás (EV charger) is rendelkezésre áll."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hozható kutya vagy kisállat a mobilházakba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, mind a Lime, mind az Orange mobilház kisállatbarát, a házi kedvenceket díjmentesen fogadjuk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Milyen közel van a Balaton Park Circuit versenypálya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A balatonfőkajári Balaton Park Circuit versenypálya mindössze néhány perc autóútra található a szállástól."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
+
 </head>
 <body>
 <header>
